@@ -1,0 +1,24 @@
+{
+  "name": "anime-battle-simulator-database",
+  "version": "1.0.0",
+  "description": "Database scripts and migrations for Randomized Anime Team Battle Simulator",
+  "main": "migrateDatabase.js",
+  "scripts": {
+    "migrate": "node migrateDatabase.js",
+    "seed": "node seedDatabase.js"
+  },
+  "keywords": [
+    "anime",
+    "battle",
+    "simulator",
+    "database",
+    "mysql",
+    "migration"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "mysql2": "^3.6.0",
+    "dotenv": "^16.3.1"
+  }
+}
